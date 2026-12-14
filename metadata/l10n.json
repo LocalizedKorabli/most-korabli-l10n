@@ -9,7 +9,7 @@
         },
         "l10n_mods": {
             "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_mods.7z",
-            "version": "26.8.2"
+            "version": "26.12.14"
         }
     },
     {
@@ -22,7 +22,7 @@
         },
         "l10n_mods": {
             "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_mods.7z",
-            "version": "26.10.3"
+            "version": "26.12.14"
         }
     }
 ]
