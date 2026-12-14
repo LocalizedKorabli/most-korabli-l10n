@@ -826,7 +826,7 @@
     ],
     [
       "Боевые ленты",
-      "Combat ribbons"
+      "Battle ribbons"
     ],
     [
       "Модификация боевых лент.",
@@ -2505,8 +2505,8 @@
       "The modification notifies you in port about the availability of new versions of your installed mods in МОСТ."
     ],
     [
-      "Калькулятор ресурсов 🕐",
-      "Resource Calculator 🕐"
+      "Калькулятор ресурсов",
+      "Resource Calculator"
     ],
     [
       "Модификация рассчитывает количество ресурсов, которое вы можете получить сбив праздничные награды со своих кораблей в порту.",
@@ -2749,8 +2749,8 @@
       "Expanded Tech Tree"
     ],
     [
-      "Модификация Дерева развития кораблей. Предоставляет возможность ознакомиться с кораблями, добавленными в клиент игры, недоступными для покупки или находящимися на тестировании.",
-      "Modification of the ship tech tree. Provides the ability to view ships added to the game client, unavailable for purchase, or currently being tested."
+      "Модификация Дерева развития кораблей. Предоставляет возможность ознакомиться с кораблями, добавленными в клиент игры, недоступными для покупки или находящимися на тестировании, а также изменять порядок наций в меню развития.",
+      "Modification of the ship tech tree. Provides the ability to view ships added to the game client that are unavailable for purchase or are undergoing testing, as well as to change the order of nations in the tech tree."
     ],
     [
       "Порты",
@@ -3273,30 +3273,6 @@
       "Replays"
     ],
     [
-      "Включение записи реплеев",
-      "Enabling replay recording"
-    ],
-    [
-      "Включение функции записи реплеев боёв.",
-      "Enable the battle replay recording function."
-    ],
-    [
-      "Отключение записи реплеев",
-      "Disabling replay recording"
-    ],
-    [
-      "Отключение функции записи реплеев боёв.",
-      "Disable the battle replay recording function."
-    ],
-    [
-      "Снятие ограничения",
-      "Removal of restriction"
-    ],
-    [
-      "Отключение лимита записи файлов реплеев игры.",
-      "Remove the limit for recording game replay files."
-    ],
-    [
       "Зоны поражения",
       "Damage areas"
     ],
@@ -3599,6 +3575,158 @@
     [
       "Мод добавляет изученные перки, во всплывающие подсказки командиров.",
       "The mod adds learned skills to the commander's tooltips."
+    ],
+    [
+      "Радар",
+      "Radar"
+    ],
+    [
+      "Модификация заменяет компас в левом нижнем углу на многофункциональный радар с отображение всех кораблей и авиации в радиусе 12км, а также их углов по отношению к вам.",
+      "The mod replaces the compass in the lower left corner with a multifunctional radar displaying all ships and aircraft within a radius of 12 km, as well as their angles relative to you."
+    ],
+    [
+      "Тепловые карты перков",
+      "Skill heatmaps"
+    ],
+    [
+      "Модификация добавляет в окно навыков командира кнопку, включающую тепловую карту. Иллюстрирует как часто тот или иной перк устанавливают на корабль игроки.",
+      "The mod adds a button to the commander skills window that enables a heatmap. It illustrates how often players assign a particular skill to a ship."
+    ],
+    [
+      "Внимание! Карта включает не серверную выборку, а лишь данные, собранные при помощи данного мода и анализа портала реплеев.",
+      "Attention! The heatmap does not include server-side sampling, but only data collected using this mod and analysis of the replay portal."
+    ],
+    [
+      "Ледяной Каньон",
+      "Ice Canyon"
+    ],
+    [
+      "Живописный арктический фьорд в лучах солнца на закате.",
+      "A picturesque Arctic fjord in the rays of the sun at sunset."
+    ],
+    [
+      "Макет: Санкт-Петербург",
+      "Blueprint: St. Petersburg"
+    ],
+    [
+      "Украшенный макет города Санкт-Петербург.",
+      "Decorated model of the city of Saint Petersburg."
+    ],
+    [
+      "Временная модификация.",
+      "Temporary modification."
+    ],
+    [
+      "Лукоморье: Остров Буян",
+      "Lukomorye: Buyan Island"
+    ],
+    [
+      "Порт по мотивам режима «Оборона Лукоморья».",
+      "A port based on the \"Defense of Lukomorye\" mode."
+    ],
+    [
+      "Версионирование",
+      "Versioning"
+    ],
+    [
+      "Хранить реплеи в папке с номером версии, например ../replays/25.6.0.0/",
+      "Store replays in a folder with the version number, e.g. ../replays/25.6.0.0/"
+    ],
+    [
+      "Хранение реплеев",
+      "Replay storage"
+    ],
+    [
+      "Настройка количества хранимых реплеев. По-умолчанию 30.",
+      "Setting the number of stored replays. Default is 30."
+    ],
+    [
+      "15 реплеев",
+      "15 replays"
+    ],
+    [
+      "Хранить 15 последних реплеев.",
+      "Keep the last 15 replays."
+    ],
+    [
+      "30 реплеев",
+      "30 replays"
+    ],
+    [
+      "Хранить 30 последних реплеев.",
+      "Keep the last 30 replays."
+    ],
+    [
+      "Данное значение установлено для игры по-умолчанию.",
+      "This value is set as default for the game."
+    ],
+    [
+      "50 реплеев",
+      "50 replays"
+    ],
+    [
+      "Хранить 50 последних реплеев.",
+      "Keep the last 50 replays."
+    ],
+    [
+      "100 реплеев",
+      "100 replays"
+    ],
+    [
+      "Хранить 100 последних реплеев.",
+      "Keep the last 100 replays."
+    ],
+    [
+      "Снять ограничения",
+      "Remove restrictions"
+    ],
+    [
+      "Хранить все реплеи.",
+      "Keep all replays."
+    ],
+    [
+      "Отключение записи",
+      "Disabled"
+    ],
+    [
+      "Не записывать реплеи.",
+      "Keep no replay."
+    ],
+    [
+      "Медиатека скриншотов",
+      "Screenshot Media Library"
+    ],
+    [
+      "Добавляет в порт вкладку Медиатеки из которой вы можете просматривать и управлять сделанными в игре скриншотами.",
+      "Adds a Media Library tab to the port, where you can view and manage in-game screenshots."
+    ],
+    [
+      "Временная модификация.",
+      "Temporary modification."
+    ],
+    [
+      "Новогодний Тихий берег",
+      "New Year's Serene Coast"
+    ],
+    [
+      "Реконструкция карты из Мира Танков в виде порта со сменой дня и ночи. Небольшой живой городок на берегу залива: движущийся транспорт, работающая железная дорога и освещение в окнах, включающееся в ночное время суток.",
+      "Reconstruction of a Mir Tankov map as a port with a day-and-night cycle. A small lively town on the shore of the bay: moving vehicles, a working railway, and window lights that turn on at night."
+    ],
+    [
+      "GeneralPunk_LST [RU]",
+      "GeneralPunk_LST [RU]"
+    ],
+    [
+      "Копия официальной озвучки командира Александра Харитонова.",
+      "Copy of the official voiceover for Commander Alexander Kharitonov."
+    ],
+    [
+      "Rushcore [RU]",
+      "Rushcore [RU]"
+    ],
+    [
+      "Копия официальной озвучки командира Павла Полякова.",
+      "Copy of the official voice-over of Commander Pavel Polyakov."
     ]
   ]
 }
