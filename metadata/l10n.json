@@ -3,7 +3,7 @@
     "id": "de_DE",
     "name": "Deutsch",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/de_DE/most_l10n_app.7z",
+      "path": "https://dl.localizedkorabli.org/lateral/most/de_DE/most_l10n_app.7z?v=acd95d20c28224c8",
       "version": "26.12.19",
       "supported_most_version": "3.2.1.0"
     },
@@ -16,7 +16,7 @@
     "id": "en_US",
     "name": "English",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_app.7z",
+      "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_app.7z?v=815267deaef2749d",
       "version": "26.12.19",
       "supported_most_version": "3.2.1.0"
     },
@@ -29,7 +29,7 @@
     "id": "es_ES",
     "name": "Español",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/es_ES/most_l10n_app.7z",
+      "path": "https://dl.localizedkorabli.org/lateral/most/es_ES/most_l10n_app.7z?v=1b55062bdbfb096e",
       "version": "26.12.19",
       "supported_most_version": "3.2.1.0"
     },
@@ -42,7 +42,7 @@
     "id": "ja_JP",
     "name": "日本語",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_app.7z",
+      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_app.7z?v=a600bf932e6c89c5",
       "version": "26.12.19",
       "supported_most_version": "3.2.1.0"
     },
@@ -55,7 +55,7 @@
     "id": "zh_CN",
     "name": "简体中文",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_app.7z",
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_app.7z?v=dc517bc21603ecd1",
       "version": "26.12.19",
       "supported_most_version": "3.2.1.0"
     },
@@ -68,7 +68,7 @@
     "id": "zh_TW",
     "name": "繁體中文",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/zh_TW/most_l10n_app.7z",
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_TW/most_l10n_app.7z?v=de26bc532b82e272",
       "version": "26.12.19",
       "supported_most_version": "3.2.1.0"
     },
