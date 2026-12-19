@@ -1,0 +1,42 @@
+name: Refresh download website
+
+on:
+  push:
+    branches: [main]
+    paths: [metadata/l10n.json]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: most-website
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Wait for the public manifest to match the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file=metadata/l10n.json
+          expected=$(gh api "repos/$GITHUB_REPOSITORY/contents/$file?ref=$GITHUB_SHA" --jq .sha)
+          for attempt in {1..24}; do
+            if curl -fsS --max-time 10 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/$file" -o manifest.json &&
+               [[ "$(git hash-object manifest.json)" == "$expected" ]]; then
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "Public manifest has not refreshed."
+          exit 1
+      - name: Trigger Cloudflare Pages
+        env:
+          HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
+        run: |
+          test -n "$HOOK" || { echo "Missing CF_PAGES_DEPLOY_HOOK"; exit 1; }
+          curl --fail --silent --show-error --max-time 30 --output /dev/null --request POST "$HOOK"
