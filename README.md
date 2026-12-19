@@ -13,7 +13,9 @@
 
 ## 集成
 
-[JSON 清单](https://raw.githubusercontent.com/LocalizedKorabli/most-korabli-l10n/main/metadata/l10n.json)按语言列出可用下载。使用 `id` 匹配语言，分别比较 `l10n_app.version` 和 `l10n_mods.version` 判断是否需要更新。
+[JSON 清单](https://raw.githubusercontent.com/LocalizedKorabli/most-korabli-l10n/main/metadata/l10n.json)按语言列出可用下载。使用 `id` 匹配语言，分别检查 `l10n_app` 和 `l10n_mods`。远端 `version` 更高，或版本相同但 `sha256` 与安装时记录的值不同，都表示对应的包有更新。
+
+保留 `path` 中的查询参数。下载后、解压前，计算整个 7z 文件的 SHA-256，与 `sha256` 的 64 位十六进制值核对。校验失败时请重新获取清单和压缩包。
 
 ## 许可
 
