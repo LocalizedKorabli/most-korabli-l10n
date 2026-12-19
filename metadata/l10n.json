@@ -1,28 +1,80 @@
 [
-    {
-        "id": "en_US",
-        "name": "English",
-        "l10n_app": {
-            "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_app.7z",
-            "version": "26.8.2",
-            "supported_most_version": "3.2.1.0"
-        },
-        "l10n_mods": {
-            "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_mods.7z",
-            "version": "26.12.14"
-        }
+  {
+    "id": "de_DE",
+    "name": "Deutsch",
+    "l10n_app": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/de_DE/most_l10n_app.7z",
+      "version": "26.12.19",
+      "supported_most_version": "3.2.1.0"
     },
-    {
-        "id": "zh_CN",
-        "name": "简体中文",
-        "l10n_app": {
-            "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_app.7z",
-            "version": "26.8.2",
-            "supported_most_version": "3.2.1.0"
-        },
-        "l10n_mods": {
-            "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_mods.7z",
-            "version": "26.12.14"
-        }
+    "l10n_mods": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/de_DE/most_l10n_mods.7z",
+      "version": "26.12.19"
     }
+  },
+  {
+    "id": "en_US",
+    "name": "English",
+    "l10n_app": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_app.7z",
+      "version": "26.12.19",
+      "supported_most_version": "3.2.1.0"
+    },
+    "l10n_mods": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_mods.7z",
+      "version": "26.12.19"
+    }
+  },
+  {
+    "id": "es_ES",
+    "name": "Español",
+    "l10n_app": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/es_ES/most_l10n_app.7z",
+      "version": "26.12.19",
+      "supported_most_version": "3.2.1.0"
+    },
+    "l10n_mods": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/es_ES/most_l10n_mods.7z",
+      "version": "26.12.19"
+    }
+  },
+  {
+    "id": "ja_JP",
+    "name": "日本語",
+    "l10n_app": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_app.7z",
+      "version": "26.12.19",
+      "supported_most_version": "3.2.1.0"
+    },
+    "l10n_mods": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_mods.7z",
+      "version": "26.12.19"
+    }
+  },
+  {
+    "id": "zh_CN",
+    "name": "简体中文",
+    "l10n_app": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_app.7z",
+      "version": "26.12.19",
+      "supported_most_version": "3.2.1.0"
+    },
+    "l10n_mods": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_mods.7z",
+      "version": "26.12.19"
+    }
+  },
+  {
+    "id": "zh_TW",
+    "name": "繁體中文",
+    "l10n_app": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_TW/most_l10n_app.7z",
+      "version": "26.12.19",
+      "supported_most_version": "3.2.1.0"
+    },
+    "l10n_mods": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_TW/most_l10n_mods.7z",
+      "version": "26.12.19"
+    }
+  }
 ]
