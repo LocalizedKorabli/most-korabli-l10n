@@ -1,3 +1,5 @@
+/.development/
 .reasonix/
 reasonix.toml
 __pycache__/
+/.env
