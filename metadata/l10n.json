@@ -3,90 +3,90 @@
     "id": "de_DE",
     "name": "Deutsch",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/de_DE/most_l10n_app.7z?v=5008ea8e971f9d73",
-      "version": "26.12.19",
-      "sha256": "5008ea8e971f9d73431b0fb2b6e4c671fac9aaca903993db9e7f7de8792da570",
+      "path": "https://dl.localizedkorabli.org/lateral/most/de_DE/most_l10n_app.7z?v=31591d81b629b37a",
+      "version": "26.12.22",
+      "sha256": "31591d81b629b37a1c33285b7eafaabfd6eda0237e46ea1cf78351b953ee8211",
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/de_DE/most_l10n_mods.7z?v=d8c11e1bc237a56c",
-      "version": "26.12.19",
-      "sha256": "d8c11e1bc237a56c25e0ea1170e56bd1319c1bc0f7a6be20831e708fefa49e1c"
+      "path": "https://dl.localizedkorabli.org/lateral/most/de_DE/most_l10n_mods.7z?v=7f615dd08421a2dd",
+      "version": "26.12.22",
+      "sha256": "7f615dd08421a2dd889856be6594fc776572348aff3b31e2424baef3eb42cb23"
     }
   },
   {
     "id": "en_US",
     "name": "English",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_app.7z?v=e7f8d36d63133372",
-      "version": "26.12.19",
-      "sha256": "e7f8d36d63133372eea7b531ba4e0b4d674bd28810fe1fe955155150533e9545",
+      "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_app.7z?v=1314c0e5a619aa6a",
+      "version": "26.12.22",
+      "sha256": "1314c0e5a619aa6a09fdb2ca2fe3f694bad2616a4725d725cdad1365e1d48e6e",
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_mods.7z?v=1817547e3888ec7f",
-      "version": "26.12.19",
-      "sha256": "1817547e3888ec7fadcfa6068db020781eaa9fda58bdbe56e44bb55e292af7f4"
+      "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_mods.7z?v=afd237a15e76ff36",
+      "version": "26.12.22",
+      "sha256": "afd237a15e76ff36c10fb6d99df3f6e5f459fe33934844b34dac889430d38612"
     }
   },
   {
     "id": "es_ES",
     "name": "Español",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/es_ES/most_l10n_app.7z?v=18569696c1ec1d70",
-      "version": "26.12.19",
-      "sha256": "18569696c1ec1d70f85a03ba320ee1e11313d32ef543bcc58cd1703ccf804b48",
+      "path": "https://dl.localizedkorabli.org/lateral/most/es_ES/most_l10n_app.7z?v=ced305c1b1481d72",
+      "version": "26.12.22",
+      "sha256": "ced305c1b1481d72fd99a398b10d4b13ed9a49c501f68ff252b62880d02805dd",
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/es_ES/most_l10n_mods.7z?v=c4ce2f61ae7a8318",
-      "version": "26.12.19",
-      "sha256": "c4ce2f61ae7a8318788c334c7affdea4b237b8c66f8fb2f88f1d71ac656ab5d9"
+      "path": "https://dl.localizedkorabli.org/lateral/most/es_ES/most_l10n_mods.7z?v=51f60b357632c3bb",
+      "version": "26.12.22",
+      "sha256": "51f60b357632c3bb02ff2233243eb7beb1e506856798cb24ee1dcb43394ff36a"
     }
   },
   {
     "id": "ja_JP",
     "name": "日本語",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_app.7z?v=c4180e1ef162b3ab",
-      "version": "26.12.19",
-      "sha256": "c4180e1ef162b3abf3e873916ae4b25ff8a59e7d6de4bbefab64c4488cad51d1",
+      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_app.7z?v=cafb9ae6547244e1",
+      "version": "26.12.22",
+      "sha256": "cafb9ae6547244e120b381308a2e7913d4fe3f3a791c01b9a66b75e6b58310ec",
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_mods.7z?v=12b76f1f9e25720d",
-      "version": "26.12.19",
-      "sha256": "12b76f1f9e25720d4b92f02ed1ccb9459cf627cb61d1d58da72ffb30f3d1ab12"
+      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_mods.7z?v=4c7bd348c1475461",
+      "version": "26.12.22",
+      "sha256": "4c7bd348c1475461b1315e38733dc8ded12de6c98b41e239bf2cf894f72bf771"
     }
   },
   {
     "id": "zh_CN",
     "name": "简体中文",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_app.7z?v=29b442cafda092fb",
-      "version": "26.12.19",
-      "sha256": "29b442cafda092fb578edf470f9a419af3602eadd7c21ac8785f040c7b3d0939",
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_app.7z?v=d0b3ecaf9ecabd31",
+      "version": "26.12.22",
+      "sha256": "d0b3ecaf9ecabd316d411286239230f4f290ba5889fe75c3ed2ab0c2c7db16ec",
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_mods.7z?v=c89eb616557d67c1",
-      "version": "26.12.19",
-      "sha256": "c89eb616557d67c1748f5d0515e9162163eb5f281e47f92edd7a247cd0c62b0a"
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_mods.7z?v=97d1fd3a1aa36b55",
+      "version": "26.12.22",
+      "sha256": "97d1fd3a1aa36b552b07238ebe50eeb34ee529bf7b76197475096f9ee1fccfb2"
     }
   },
   {
     "id": "zh_TW",
     "name": "繁體中文",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/zh_TW/most_l10n_app.7z?v=720f6324584892ad",
-      "version": "26.12.19",
-      "sha256": "720f6324584892adbdb9720f96ede7eb7a2d58b61fc368a627d64ce99ab69bfa",
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_TW/most_l10n_app.7z?v=2e45846bcc2ebd30",
+      "version": "26.12.22",
+      "sha256": "2e45846bcc2ebd303eab4638f1726e48cb8ff8a2c8a13bdf566a8f740a918fbe",
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/zh_TW/most_l10n_mods.7z?v=b0f0c885776bc80f",
-      "version": "26.12.19",
-      "sha256": "b0f0c885776bc80f5d5f228a0507b067b4f3c6a6ae3af9f8d0227b691ddae0df"
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_TW/most_l10n_mods.7z?v=b26eeb4ec0b75a53",
+      "version": "26.12.22",
+      "sha256": "b26eeb4ec0b75a53c8a456eea492b39890171ef0b1953c8300f798a346b96161"
     }
   }
 ]
