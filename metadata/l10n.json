@@ -48,15 +48,30 @@
     "id": "ja_JP",
     "name": "日本語",
     "l10n_app": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_app.7z?v=cafb9ae6547244e1",
-      "version": "26.12.22",
-      "sha256": "cafb9ae6547244e120b381308a2e7913d4fe3f3a791c01b9a66b75e6b58310ec",
+      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_app.7z?v=69a6f83dfe72006b",
+      "version": "26.12.24",
+      "sha256": "69a6f83dfe72006baa7ea311c749f69437cf1e8775a95742334e3ac1bb7564f5",
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_mods.7z?v=51be8193778db417",
-      "version": "26.12.23",
-      "sha256": "51be8193778db4176d95877599e6bae3ec183afe962d7f094b0a704b0f4da456"
+      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_mods.7z?v=950794432de09333",
+      "version": "26.12.24",
+      "sha256": "950794432de09333c740b6d0e559b8c3efa4159f52791837873aeb91cc375b78"
+    }
+  },
+  {
+    "id": "ko_KR",
+    "name": "한국어",
+    "l10n_app": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/ko_KR/most_l10n_app.7z?v=739b648acaac789b",
+      "version": "26.12.24",
+      "sha256": "739b648acaac789ba5d734b756811eaec8e2425d4878fe6852421d2f1e15c60c",
+      "supported_most_version": "3.2.1.0"
+    },
+    "l10n_mods": {
+      "path": "https://dl.localizedkorabli.org/lateral/most/ko_KR/most_l10n_mods.7z?v=dfb78b4741038134",
+      "version": "26.12.24",
+      "sha256": "dfb78b4741038134f664fafae3c8984dda98173ff7989ca459bd187c048416d6"
     }
   },
   {
@@ -69,9 +84,9 @@
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_mods.7z?v=2f233fcb39c96435",
-      "version": "26.12.23",
-      "sha256": "2f233fcb39c964354d68965c19da3029b7bbdaa0485ec01574051eda856b43f3"
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_mods.7z?v=1946db854f22737e",
+      "version": "26.12.24",
+      "sha256": "1946db854f22737e89b0f67eb0b1c6270e9261c39134cb4e1f6a0f56940309cf"
     }
   },
   {
