@@ -9,9 +9,9 @@
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/de_DE/most_l10n_mods.7z?v=b89c85eb7ee25c5f",
-      "version": "26.12.23",
-      "sha256": "b89c85eb7ee25c5f30bdd737b74d40544cc46ffe3f38aba4f409ee83ea585be0"
+      "path": "https://dl.localizedkorabli.org/lateral/most/de_DE/most_l10n_mods.7z?v=7c5fd424b9554d02",
+      "version": "26.12.26",
+      "sha256": "7c5fd424b9554d022e6618ce83c295901f44d8d1f9e05ff7ade1acb7be3bd0d1"
     }
   },
   {
@@ -24,9 +24,9 @@
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_mods.7z?v=3ba4855a88881edb",
-      "version": "26.12.23",
-      "sha256": "3ba4855a88881edb2d57e928df5bd78c99a084be20316eae98ce093ed65bb205"
+      "path": "https://dl.localizedkorabli.org/lateral/most/en_US/most_l10n_mods.7z?v=8bee674117299ae5",
+      "version": "26.12.26",
+      "sha256": "8bee674117299ae5d26fc3c21b70f37e750b85c8299f1e32e26b027b6e4f7f0a"
     }
   },
   {
@@ -39,9 +39,9 @@
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/es_ES/most_l10n_mods.7z?v=bfab58428e357e47",
-      "version": "26.12.23",
-      "sha256": "bfab58428e357e47983c54b02b7a2529e8c7bcb00618dd11ea4463b62c078d84"
+      "path": "https://dl.localizedkorabli.org/lateral/most/es_ES/most_l10n_mods.7z?v=9c8d56a6ab7251f3",
+      "version": "26.12.26",
+      "sha256": "9c8d56a6ab7251f31310033db2cd467e564f6a16cda7f6f4d559d1335f2a6010"
     }
   },
   {
@@ -54,9 +54,9 @@
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_mods.7z?v=950794432de09333",
-      "version": "26.12.24",
-      "sha256": "950794432de09333c740b6d0e559b8c3efa4159f52791837873aeb91cc375b78"
+      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_mods.7z?v=309a05d040415d3f",
+      "version": "26.12.26",
+      "sha256": "309a05d040415d3f98769d7ee425710658862da2c2942681229010a10391cfc0"
     }
   },
   {
@@ -69,9 +69,9 @@
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/ko_KR/most_l10n_mods.7z?v=dfb78b4741038134",
-      "version": "26.12.24",
-      "sha256": "dfb78b4741038134f664fafae3c8984dda98173ff7989ca459bd187c048416d6"
+      "path": "https://dl.localizedkorabli.org/lateral/most/ko_KR/most_l10n_mods.7z?v=646dd5b9b002408f",
+      "version": "26.12.26",
+      "sha256": "646dd5b9b002408f992bf313d63f3520c0146249b7b4bc40b1f5a95e34419d79"
     }
   },
   {
@@ -84,9 +84,9 @@
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_mods.7z?v=1946db854f22737e",
-      "version": "26.12.24",
-      "sha256": "1946db854f22737e89b0f67eb0b1c6270e9261c39134cb4e1f6a0f56940309cf"
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_CN/most_l10n_mods.7z?v=ba62271ff406a464",
+      "version": "26.12.26",
+      "sha256": "ba62271ff406a464ba8213e43ec0fd37f0d7505a3736159d72b15347322a0808"
     }
   },
   {
@@ -99,9 +99,9 @@
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/zh_TW/most_l10n_mods.7z?v=849d9ad216fabf7b",
-      "version": "26.12.23",
-      "sha256": "849d9ad216fabf7bddc0a43bd2c252ff947f9adec3f5e51e366aa6a432a32e88"
+      "path": "https://dl.localizedkorabli.org/lateral/most/zh_TW/most_l10n_mods.7z?v=44ee0f451adbd670",
+      "version": "26.12.26",
+      "sha256": "44ee0f451adbd67093ec7f2a0e0d5fc0f0c24096d7c6849b61ad20f2e2b92da8"
     }
   }
 ]
