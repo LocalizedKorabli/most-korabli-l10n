@@ -54,9 +54,9 @@
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_mods.7z?v=309a05d040415d3f",
-      "version": "26.12.26",
-      "sha256": "309a05d040415d3f98769d7ee425710658862da2c2942681229010a10391cfc0"
+      "path": "https://dl.localizedkorabli.org/lateral/most/ja_JP/most_l10n_mods.7z?v=442b8585d8981de3",
+      "version": "26.12.27",
+      "sha256": "442b8585d8981de306297530bd80e12191450e1e7840c1efc95a5e1b765e5789"
     }
   },
   {
@@ -69,9 +69,9 @@
       "supported_most_version": "3.2.1.0"
     },
     "l10n_mods": {
-      "path": "https://dl.localizedkorabli.org/lateral/most/ko_KR/most_l10n_mods.7z?v=646dd5b9b002408f",
-      "version": "26.12.26",
-      "sha256": "646dd5b9b002408f992bf313d63f3520c0146249b7b4bc40b1f5a95e34419d79"
+      "path": "https://dl.localizedkorabli.org/lateral/most/ko_KR/most_l10n_mods.7z?v=5b5c327b47ce2eda",
+      "version": "26.12.27",
+      "sha256": "5b5c327b47ce2edadd9304eea523fcdeb5502e66c0db232e8410c4a6d4b331fe"
     }
   },
   {
